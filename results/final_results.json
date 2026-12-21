@@ -1,0 +1,11 @@
+{
+    "training_accuracy": 100.0,
+    "validation_accuracy": 78.52348993288591,
+    "test_accuracy": 78.0,
+    "test_loss": 1.0413183887798125,
+    "early_stopping_patience": 2,
+    "early_stopping_epoch": 6,
+    "best_accuracy_before_stopping": 69.12751677852349,
+    "actual_best_epoch": 13,
+    "actual_best_validation_accuracy": 74.49664429530202
+}

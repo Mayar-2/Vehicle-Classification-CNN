@@ -1,0 +1,8 @@
+{
+    "epochs": 40,
+    "batch_size": 16,
+    "learning_rate": 0.002,
+    "train_accuracy": 100.0,
+    "val_accuracy": 78.52348993288591,
+    "val_loss": 1.1450817352973375
+}
